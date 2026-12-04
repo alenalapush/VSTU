@@ -1,0 +1,14 @@
+{
+  "name": "b24-implementation",
+  "private": true,
+  "type": "module",
+  "description": "Реализация и E2E-проверка отделов и задач Bitrix24",
+  "scripts": {
+    "test:e2e": "node e2e/run.mts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
